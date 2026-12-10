@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909"><meta name="description" content="Movie Box 3 — your movie collection.">
+<title>MOVIE BOX 3</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="Movie Box 3 home"><span>MOVIE</span> BOX <b>3</b></a><div class="header-actions"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search movies..."></label><button id="adminOpen" class="admin-btn">Admin Upload</button></div></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">WELCOME TO YOUR MOVIE WORLD</p><h1>YOUR MOVIES.<br><em>YOUR BOX.</em></h1><p class="hero-sub">Discover and watch your collection in one place.</p><a href="#movies" class="primary-link">EXPLORE MOVIES <span>→</span></a></div><div class="hero-art" aria-hidden="true"><div class="reel">▶</div><div class="art-word">MB<span>3</span></div></div></section>
+<section class="section" id="movies"><div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Latest Movies</h2></div><span id="count" class="count">0 MOVIES</span></div><div id="movieGrid" class="movie-grid"><div class="empty">Loading your collection...</div></div></section>
+</main>
+<footer><a class="brand small" href="/">MOVIE BOX <b>3</b></a><p>Only upload and share movies you own or are authorized to distribute.</p></footer>
+<div id="adminModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="adminTitle"><div class="modal-card"><button class="close" id="adminClose" aria-label="Close">×</button><p class="eyebrow">CONTROL ROOM</p><h2 id="adminTitle">Admin Upload</h2><form id="uploadForm"><label>Admin password<input name="password" type="password" required placeholder="Enter admin password"></label><label>Movie title<input name="title" required maxlength="100" placeholder="Enter movie name"></label><div class="two"><label>Category<select name="category"><option>Action</option><option>Comedy</option><option>Drama</option><option>Horror</option><option>Romance</option><option>Thriller</option><option>Animation</option><option>Documentary</option><option>Other</option></select></label><label>Year<input name="year" inputmode="numeric" maxlength="4" placeholder="2026"></label></div><label>Description<textarea name="description" rows="3" maxlength="1000" placeholder="Write a short description..."></textarea></label><label>Movie video <small>MP4, WebM, MOV — up to 2 GB</small><input name="video" type="file" accept="video/mp4,video/webm,video/ogg,video/quicktime,.m4v" required></label><label>Poster image <small>Optional — JPG, PNG, WebP</small><input name="poster" type="file" accept="image/jpeg,image/png,image/webp"></label><button class="submit" type="submit">UPLOAD MOVIE</button><p id="uploadStatus" class="status" aria-live="polite"></p></form></div></div>
+<div id="playerModal" class="modal hidden" role="dialog" aria-modal="true"><div class="player-card"><button class="close" id="playerClose" aria-label="Close">×</button><video id="player" controls playsinline></video><div class="player-info"><h2 id="playerTitle"></h2><p id="playerDescription"></p></div></div></div>
+<script src="/app.js"></script>
+</body></html>
